@@ -13,3 +13,9 @@ database_id = "YOUR_D1_DATABASE_ID_HERE"
 [vars]
 # DASHBOARD_URL = "https://raw.githubusercontent.com/itsyebekhe/nahan/main/dashboard.html"
 # SUBSCRIPTION_URL = "https://raw.githubusercontent.com/itsyebekhe/nahan/main/subscription.html"
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
+invocation_logs = true
