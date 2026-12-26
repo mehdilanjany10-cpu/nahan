@@ -1,6 +1,6 @@
 name = "mehdi-gateway"
 main = "worker.js"
-compatibility_date = "2024-03-01"
+compatibility_date = "2025-06-01"
 compatibility_flags = ["nodejs_compat"]
 
 # D1 Database binding for persistent configuration, users, usage tracking, and relay health
