@@ -166,7 +166,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
       - name: Sync Optional Worker Secrets
-        if: ${{ secrets.BOT_TOKEN != '' && (github.event_name != 'workflow_dispatch' || inputs.deploy_target == 'worker') }}
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.deploy_target == 'worker' }}
         run: |
           echo "[*] Setting BOT_TOKEN secret..."
           echo "${{ secrets.BOT_TOKEN }}" | npx wrangler secret put BOT_TOKEN || true
